@@ -1,0 +1,823 @@
+[
+ {
+  "nodeId": "1:1323",
+  "name": "23/07/26 - Classic Black Phase Out - DT - EN",
+  "brand": "shaktimat",
+  "brandName": "ShaktiMat",
+  "width": 720.0,
+  "height": 3180.400146484375,
+  "sections": [
+   {
+    "nodeId": "1:1324",
+    "type": "frame",
+    "name": "Header",
+    "y": 0.0,
+    "height": 96.0
+   },
+   {
+    "nodeId": "1:1350",
+    "type": "frame",
+    "name": "Banner",
+    "y": 96.0,
+    "height": 44.4
+   },
+   {
+    "nodeId": "1:1355",
+    "type": "rounded-rectangle",
+    "name": "1200x1200_Hero_GIf_DT_EN 1",
+    "y": 140.4,
+    "height": 720.0
+   },
+   {
+    "nodeId": "1:1356",
+    "type": "frame",
+    "name": "Intro copy",
+    "y": 860.4,
+    "height": 325.4
+   },
+   {
+    "nodeId": "1:1367",
+    "type": "frame",
+    "name": "Image_DT",
+    "y": 1185.8,
+    "height": 366.0
+   },
+   {
+    "nodeId": "1:1369",
+    "type": "frame",
+    "name": "Copy",
+    "y": 1551.8,
+    "height": 463.0
+   },
+   {
+    "nodeId": "1:1378",
+    "type": "frame",
+    "name": "Footer Image DT",
+    "y": 2014.8,
+    "height": 487.2
+   },
+   {
+    "nodeId": "1:1382",
+    "type": "frame",
+    "name": "Copy",
+    "y": 2502.0,
+    "height": 524.4
+   },
+   {
+    "nodeId": "1:1391",
+    "type": "frame",
+    "name": "T&amp;Cs",
+    "y": 3026.4,
+    "height": 154.0
+   }
+  ]
+ },
+ {
+  "nodeId": "1:1395",
+  "name": "20/08/26 - Super Advanced General Launch - DT",
+  "brand": "shaktimat",
+  "brandName": "ShaktiMat",
+  "width": 720.0,
+  "height": 3167.124267578125,
+  "sections": [
+   {
+    "nodeId": "1:1396",
+    "type": "frame",
+    "name": "Header",
+    "y": 0.0,
+    "height": 96.0
+   },
+   {
+    "nodeId": "1:1455",
+    "type": "frame",
+    "name": "Footer Image",
+    "y": 1221.8,
+    "height": 265.2
+   },
+   {
+    "nodeId": "1:1463",
+    "type": "frame",
+    "name": "Copy",
+    "y": 1487.0,
+    "height": 308.0
+   },
+   {
+    "nodeId": "1:1469",
+    "type": "frame",
+    "name": "Collage DT",
+    "y": 1752.6,
+    "height": 546.1
+   },
+   {
+    "nodeId": "1:1476",
+    "type": "frame",
+    "name": "Collage DT",
+    "y": 1795.0,
+    "height": 546.1
+   },
+   {
+    "nodeId": "1:1483",
+    "type": "frame",
+    "name": "Copy",
+    "y": 2341.1,
+    "height": 366.4
+   },
+   {
+    "nodeId": "1:1491",
+    "type": "frame",
+    "name": "Footer Image DT",
+    "y": 2707.5,
+    "height": 459.6
+   }
+  ]
+ },
+ {
+  "nodeId": "1:2440",
+  "name": "28/07/26 FBB Black - DT - EN",
+  "brand": "shaktimat",
+  "brandName": "ShaktiMat",
+  "width": 720.0,
+  "height": 3243.199951171875,
+  "sections": [
+   {
+    "nodeId": "1:2441",
+    "type": "frame",
+    "name": "Header",
+    "y": 0.0,
+    "height": 96.0
+   },
+   {
+    "nodeId": "1:2467",
+    "type": "frame",
+    "name": "Banner",
+    "y": 96.0,
+    "height": 44.4
+   },
+   {
+    "nodeId": "1:2472",
+    "type": "rounded-rectangle",
+    "name": "1200x1151_Hero DT 1",
+    "y": 140.4,
+    "height": 690.6
+   },
+   {
+    "nodeId": "1:2473",
+    "type": "frame",
+    "name": "Copy",
+    "y": 831.0,
+    "height": 277.4
+   },
+   {
+    "nodeId": "1:2481",
+    "type": "frame",
+    "name": "Copy",
+    "y": 1108.4,
+    "height": 179.0
+   },
+   {
+    "nodeId": "1:2488",
+    "type": "frame",
+    "name": "3 col",
+    "y": 1287.4,
+    "height": 462.0
+   },
+   {
+    "nodeId": "1:2515",
+    "type": "frame",
+    "name": "Copy",
+    "y": 1749.4,
+    "height": 170.0
+   },
+   {
+    "nodeId": "1:2522",
+    "type": "frame",
+    "name": "Footer image DT",
+    "y": 1919.4,
+    "height": 450.0
+   },
+   {
+    "nodeId": "1:2530",
+    "type": "frame",
+    "name": "Intro copy",
+    "y": 2369.4,
+    "height": 389.0
+   },
+   {
+    "nodeId": "1:2540",
+    "type": "frame",
+    "name": "Footer DT",
+    "y": 2758.4,
+    "height": 484.8
+   }
+  ]
+ },
+ {
+  "nodeId": "1:1505",
+  "name": "EID-5447 - Lightweight Jackets_DT_v2",
+  "brand": "henri-lloyd",
+  "brandName": "Henri-Lloyd",
+  "width": 720.0,
+  "height": 2982.601806640625,
+  "sections": [
+   {
+    "nodeId": "1:1506",
+    "type": "frame",
+    "name": "Hero Gif DT",
+    "y": 0.0,
+    "height": 844.8
+   },
+   {
+    "nodeId": "1:1526",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 1129.8,
+    "height": 192.0
+   },
+   {
+    "nodeId": "1:1536",
+    "type": "frame",
+    "name": "Diagram DT",
+    "y": 1321.8,
+    "height": 636.0
+   },
+   {
+    "nodeId": "1:1568",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 1957.8,
+    "height": 110.0
+   },
+   {
+    "nodeId": "1:1607",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 2067.8,
+    "height": 48.0
+   },
+   {
+    "nodeId": "1:1618",
+    "type": "frame",
+    "name": "Products block",
+    "y": 2115.8,
+    "height": 437.8
+   },
+   {
+    "nodeId": "1:1677",
+    "type": "frame",
+    "name": "CTA&#39;s",
+    "y": 2553.6,
+    "height": 158.0
+   },
+   {
+    "nodeId": "1:1695",
+    "type": "instance",
+    "name": "Footer",
+    "y": 2711.6,
+    "height": 271.0
+   }
+  ]
+ },
+ {
+  "nodeId": "1:1696",
+  "name": "EID-7144 - Summer Sailing - Essentials_DT",
+  "brand": "henri-lloyd",
+  "brandName": "Henri-Lloyd",
+  "width": 720.0,
+  "height": 4495.7080078125,
+  "sections": [
+   {
+    "nodeId": "1:1697",
+    "type": "frame",
+    "name": "Hero DT",
+    "y": 0.0,
+    "height": 844.8
+   },
+   {
+    "nodeId": "1:1717",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 1117.8,
+    "height": 144.0
+   },
+   {
+    "nodeId": "1:1782",
+    "type": "frame",
+    "name": "Grid",
+    "y": 1261.8,
+    "height": 420.0
+   },
+   {
+    "nodeId": "1:1784",
+    "type": "frame",
+    "name": "Products block",
+    "y": 1681.8,
+    "height": 336.9
+   },
+   {
+    "nodeId": "1:1863",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 2018.7,
+    "height": 110.0
+   },
+   {
+    "nodeId": "1:1871",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 2128.7,
+    "height": 144.0
+   },
+   {
+    "nodeId": "1:1898",
+    "type": "frame",
+    "name": "Grid",
+    "y": 2272.7,
+    "height": 420.0
+   },
+   {
+    "nodeId": "1:1900",
+    "type": "frame",
+    "name": "Products block",
+    "y": 2692.7,
+    "height": 543.2
+   },
+   {
+    "nodeId": "1:1939",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 3235.9,
+    "height": 110.0
+   },
+   {
+    "nodeId": "1:1947",
+    "type": "frame",
+    "name": "2 col",
+    "y": 3345.9,
+    "height": 448.8
+   },
+   {
+    "nodeId": "1:1951",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 3794.7,
+    "height": 162.0
+   },
+   {
+    "nodeId": "1:1978",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 3956.7,
+    "height": 110.0
+   },
+   {
+    "nodeId": "1:2014",
+    "type": "frame",
+    "name": "CTA&#39;s",
+    "y": 4066.7,
+    "height": 158.0
+   },
+   {
+    "nodeId": "1:2032",
+    "type": "instance",
+    "name": "Footer",
+    "y": 4224.7,
+    "height": 271.0
+   }
+  ]
+ },
+ {
+  "nodeId": "1:2033",
+  "name": "EID-7687 - Polygiene Email_DT_v2",
+  "brand": "henri-lloyd",
+  "brandName": "Henri-Lloyd",
+  "width": 720.0,
+  "height": 3810.39990234375,
+  "sections": [
+   {
+    "nodeId": "1:2034",
+    "type": "frame",
+    "name": "Hero Gif DT",
+    "y": 0.0,
+    "height": 844.8
+   },
+   {
+    "nodeId": "1:2054",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 1099.8,
+    "height": 139.2
+   },
+   {
+    "nodeId": "1:2081",
+    "type": "frame",
+    "name": "Grid",
+    "y": 1239.0,
+    "height": 433.2
+   },
+   {
+    "nodeId": "1:2084",
+    "type": "frame",
+    "name": "Grid DT",
+    "y": 1672.2,
+    "height": 525.4
+   },
+   {
+    "nodeId": "1:2144",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 2197.6,
+    "height": 139.2
+   },
+   {
+    "nodeId": "1:2171",
+    "type": "frame",
+    "name": "Grid",
+    "y": 2336.8,
+    "height": 433.2
+   },
+   {
+    "nodeId": "1:2177",
+    "type": "frame",
+    "name": "Grid DT",
+    "y": 2770.0,
+    "height": 501.4
+   },
+   {
+    "nodeId": "1:2230",
+    "type": "frame",
+    "name": "Content Block",
+    "y": 3271.4,
+    "height": 110.0
+   },
+   {
+    "nodeId": "1:2266",
+    "type": "frame",
+    "name": "CTA&#39;s",
+    "y": 3381.4,
+    "height": 158.0
+   },
+   {
+    "nodeId": "1:2284",
+    "type": "instance",
+    "name": "Footer",
+    "y": 3539.4,
+    "height": 271.0
+   }
+  ]
+ },
+ {
+  "nodeId": "1:2285",
+  "name": "28/07/26 - NA Day hiking essentials",
+  "brand": "helly-hansen",
+  "brandName": "Helly Hansen",
+  "width": 720.0,
+  "height": 4569.0,
+  "sections": [
+   {
+    "nodeId": "1:2286",
+    "type": "instance",
+    "name": "NavBar",
+    "y": 0.0,
+    "height": 81.0
+   },
+   {
+    "nodeId": "1:2287",
+    "type": "frame",
+    "name": "Frame 64",
+    "y": 81.0,
+    "height": 678.0
+   },
+   {
+    "nodeId": "1:2291",
+    "type": "frame",
+    "name": "Frame 43",
+    "y": 759.0,
+    "height": 2169.0
+   },
+   {
+    "nodeId": "1:2298",
+    "type": "frame",
+    "name": "Frame 97",
+    "y": 2928.0,
+    "height": 42.0
+   },
+   {
+    "nodeId": "1:2299",
+    "type": "frame",
+    "name": "Body \u2192 Row",
+    "y": 2970.0,
+    "height": 425.0
+   },
+   {
+    "nodeId": "1:2318",
+    "type": "frame",
+    "name": "Frame 98",
+    "y": 3395.0,
+    "height": 50.0
+   },
+   {
+    "nodeId": "1:2319",
+    "type": "instance",
+    "name": "Blog Section",
+    "y": 3445.0,
+    "height": 587.0
+   },
+   {
+    "nodeId": "1:2320",
+    "type": "frame",
+    "name": "Frame 99",
+    "y": 4032.0,
+    "height": 42.0
+   },
+   {
+    "nodeId": "1:2321",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 4074.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2322",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 4144.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2323",
+    "type": "instance",
+    "name": "Footer",
+    "y": 4214.0,
+    "height": 355.0
+   }
+  ]
+ },
+ {
+  "nodeId": "1:2324",
+  "name": "30/07/26 - NA Summer must haves ",
+  "brand": "helly-hansen",
+  "brandName": "Helly Hansen",
+  "width": 720.0,
+  "height": 5152.0,
+  "sections": [
+   {
+    "nodeId": "1:2325",
+    "type": "instance",
+    "name": "NavBar",
+    "y": 0.0,
+    "height": 81.0
+   },
+   {
+    "nodeId": "1:2326",
+    "type": "frame",
+    "name": "Frame 64",
+    "y": 81.0,
+    "height": 867.0
+   },
+   {
+    "nodeId": "1:2330",
+    "type": "frame",
+    "name": "Mosaic Grid - DT",
+    "y": 948.0,
+    "height": 568.0
+   },
+   {
+    "nodeId": "1:2333",
+    "type": "frame",
+    "name": "Frame 43",
+    "y": 1516.0,
+    "height": 2177.0
+   },
+   {
+    "nodeId": "1:2340",
+    "type": "frame",
+    "name": "Frame 97",
+    "y": 3693.0,
+    "height": 42.0
+   },
+   {
+    "nodeId": "1:2341",
+    "type": "instance",
+    "name": "Category Tiles",
+    "y": 3735.0,
+    "height": 880.0
+   },
+   {
+    "nodeId": "1:2342",
+    "type": "frame",
+    "name": "Frame 98",
+    "y": 4615.0,
+    "height": 42.0
+   },
+   {
+    "nodeId": "1:2343",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 4657.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2344",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 4727.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2345",
+    "type": "instance",
+    "name": "Footer",
+    "y": 4797.0,
+    "height": 355.0
+   }
+  ]
+ },
+ {
+  "nodeId": "1:2346",
+  "name": "2026/07/22 - WWEID-211 - EU HH Connect",
+  "brand": "helly-hansen",
+  "brandName": "Helly Hansen",
+  "width": 720.0,
+  "height": 3585.0,
+  "sections": [
+   {
+    "nodeId": "1:2347",
+    "type": "instance",
+    "name": "NavBar",
+    "y": 0.0,
+    "height": 86.0
+   },
+   {
+    "nodeId": "1:2348",
+    "type": "frame",
+    "name": "Frame 115",
+    "y": 86.0,
+    "height": 435.0
+   },
+   {
+    "nodeId": "1:2354",
+    "type": "instance",
+    "name": "Hero Copy",
+    "y": 521.0,
+    "height": 100.0
+   },
+   {
+    "nodeId": "1:2355",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 621.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2356",
+    "type": "frame",
+    "name": "Frame 129",
+    "y": 691.0,
+    "height": 603.0
+   },
+   {
+    "nodeId": "1:2371",
+    "type": "frame",
+    "name": "Frame 130",
+    "y": 1294.0,
+    "height": 561.0
+   },
+   {
+    "nodeId": "1:2386",
+    "type": "frame",
+    "name": "Frame 131",
+    "y": 1855.0,
+    "height": 1114.0
+   },
+   {
+    "nodeId": "1:2409",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 2969.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2410",
+    "type": "frame",
+    "name": "Frame 132",
+    "y": 3039.0,
+    "height": 42.0
+   },
+   {
+    "nodeId": "1:2411",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 3081.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2412",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 3151.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2413",
+    "type": "instance",
+    "name": "Footer",
+    "y": 3221.0,
+    "height": 364.0
+   }
+  ]
+ },
+ {
+  "nodeId": "1:2414",
+  "name": "2026/08/03 - WWEID-220 - NA Summer Essentials",
+  "brand": "helly-hansen",
+  "brandName": "Helly Hansen",
+  "width": 720.0,
+  "height": 3712.0,
+  "sections": [
+   {
+    "nodeId": "1:2415",
+    "type": "instance",
+    "name": "NavBar",
+    "y": 0.0,
+    "height": 86.0
+   },
+   {
+    "nodeId": "1:2416",
+    "type": "frame",
+    "name": "Frame 115",
+    "y": 86.0,
+    "height": 435.0
+   },
+   {
+    "nodeId": "1:2421",
+    "type": "instance",
+    "name": "Hero Copy",
+    "y": 521.0,
+    "height": 100.0
+   },
+   {
+    "nodeId": "1:2422",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 621.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2423",
+    "type": "instance",
+    "name": "Headline",
+    "y": 691.0,
+    "height": 86.0
+   },
+   {
+    "nodeId": "1:2424",
+    "type": "frame",
+    "name": "Frame 41",
+    "y": 777.0,
+    "height": 1534.0
+   },
+   {
+    "nodeId": "1:2428",
+    "type": "frame",
+    "name": "Frame 131",
+    "y": 2311.0,
+    "height": 475.0
+   },
+   {
+    "nodeId": "1:2431",
+    "type": "frame",
+    "name": "Banner Image",
+    "y": 2786.0,
+    "height": 380.0
+   },
+   {
+    "nodeId": "1:2436",
+    "type": "frame",
+    "name": "Frame 132",
+    "y": 3166.0,
+    "height": 42.0
+   },
+   {
+    "nodeId": "1:2437",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 3208.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2438",
+    "type": "instance",
+    "name": "Button-Block",
+    "y": 3278.0,
+    "height": 70.0
+   },
+   {
+    "nodeId": "1:2439",
+    "type": "instance",
+    "name": "Footer",
+    "y": 3348.0,
+    "height": 364.0
+   }
+  ]
+ }
+]

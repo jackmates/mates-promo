@@ -1,0 +1,12 @@
+node_modules/
+out/
+*.mp4
+*.mp3
+*.wav
+public/emails/*.jpg
+public/emails/*.png
+public/fonts/*.otf
+public/fonts/*.ttf
+public/fonts/*.woff2
+.DS_Store
+!plugins/mates-promo/docs/*.mp4
