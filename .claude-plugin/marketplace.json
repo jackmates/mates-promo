@@ -1,12 +1,17 @@
 {
   "name": "mates-promo",
-  "owner": { "name": "MATES", "email": "jack@matesincorporated.com" },
+  "owner": {
+    "name": "MATES",
+    "email": "jack@matesincorporated.com"
+  },
   "plugins": [
     {
       "name": "mates-promo",
       "source": "./plugins/mates-promo",
-      "description": "MATES promo production tools. Currently: monthly wrap up video, a beat cut email showcase built from Figma email frames with Remotion.",
-      "author": { "name": "MATES" }
+      "description": "The MATES team plugin: brand system, email audit pipeline, and the monthly wrap up video.",
+      "author": {
+        "name": "MATES"
+      }
     }
   ]
 }

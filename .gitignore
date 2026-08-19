@@ -10,3 +10,5 @@ public/fonts/*.ttf
 public/fonts/*.woff2
 .DS_Store
 !plugins/mates-promo/docs/*.mp4
+plugins/mates-promo/skills/mates-brand/fonts/*.otf
+plugins/mates-promo/skills/mates-brand/fonts/*.ttf
