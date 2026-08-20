@@ -9,7 +9,16 @@ A Remotion 4 project (bundled at `${CLAUDE_PLUGIN_ROOT}/project`) that turns ema
 
 ## The brief to collect
 
-Ask for anything missing, in one message: the month; Figma frame links grouped by brand (one link per email, node id in the URL); title text (intro kicker, main title, end card line); the audio track as an attached MP3 or WAV. Everything else defaults. `docs/how-to-request-a-video.md` (one level up from this skill) has a simple and an advanced example prompt; point users to it.
+Ask for anything missing, in one message: the month; Figma frame links grouped by brand (one link per email, node id in the URL); title text (intro kicker, main title, end card line); the audio track as an attached MP3 or WAV. The track is optional: when none is attached, do not ask for one; run the track selection step below instead. Everything else defaults. `docs/how-to-request-a-video.md` (one level up from this skill) has a simple and an advanced example prompt; point users to it.
+
+## Track selection (when no track is provided)
+
+Full sound rules live in `references/music-style.md` (this skill's folder). The short version:
+
+1. **Estimate the video length.** Count the scenes the timeline will have (intro + full grid + split and trio/grid per brand by the count rules + end card) and estimate 3 to 5 seconds per scene. A ten email, three brand roundup is about 9 scenes, so roughly 27 to 45 seconds.
+2. **Search the connected music libraries.** Epidemic Sound is the primary (search via its MCP tools); check Artlist too if a music search connection is available (the Artlist AI generation MCP has no music search, so usually Epidemic only). Default prompt is the showreel sound: big room festival energy. Epidemic recipe: genre slugs `big-room-house`, `edm`, `bass-house`; moods `euphoric`, `restless`, `epic`; vocal type "no vocals" or "vocal presence", never "lead vocals"; the track must hit hard early or have a clear drop the edit can start on. Prefer short punchy tracks: filter duration to at least the target length and sort by duration ascending so candidates stay close to the video's length rather than three minute album cuts. If the user names a different vibe or tier, use the tiers in `references/music-style.md` instead of the default.
+3. **Offer 3 candidates and wait.** Present exactly three tracks with title, artist, bpm, duration, and a playable preview link (the `lqmp3Url`) plus the Epidemic page link. Do not start the edit until the user picks one (or asks for a re-roll).
+4. **License before publish.** Once picked, download the track through the Epidemic connection so the account licence attaches. Never render a deliverable with preview-only audio.
 
 ## Setup (once per session)
 

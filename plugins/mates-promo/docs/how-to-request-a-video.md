@@ -1,6 +1,6 @@
 # How to request a monthly wrap up video
 
-Send Claude three things: **the email links, the titles, and the music.** That is a complete brief. Everything else has a sensible default, and you only add lines when you want to override one.
+Send Claude two things: **the email links and the titles.** That is a complete brief. Music is optional: attach a track if you have one, and if you do not, Claude searches Epidemic Sound (and Artlist where a music connection is available) and offers three preview links in the showreel big room festival sound, sized to the video's length, before anything is cut. Everything else has a sensible default, and you only add lines when you want to override one.
 
 ---
 
@@ -23,7 +23,7 @@ This is the minimum that works. Copy it, swap the links and text, attach your tr
 > - Main title: SEPTEMBER ROUNDUP
 > - End card: www.matesincorporated.com
 >
-> **Music:** attached.
+> **Music:** attached. (Or leave this line out and Claude offers three tracks to pick from.)
 
 Claude picks the scene order, the templates for each brand's email count, the transitions, and the split panel look, then confirms its choices with the first render.
 
@@ -78,7 +78,7 @@ Select the email frame on the canvas and copy its link with Cmd+L. A selected fr
 
 ## Supplying the music
 
-Attach the file (MP3 or WAV) to the message. Tracks come from Artlist or Epidemic Sound; logins are in Bitwarden. No track in mind? Say "pick something and show me the beat analysis" and you will get options before anything is cut. The track must be licensed before the video is published.
+Attach the file (MP3 or WAV) to the message, or leave it out entirely. With no track attached, Claude estimates the video's length from the scene count (3 to 5 seconds per scene), searches Epidemic Sound (and Artlist where a music connection is available) for short tracks in that range with the default showreel big room festival vibe, and sends back three preview links to pick from before the edit is built. Ask for a re-roll or a different vibe (calmer, darker, more percussive) if none land. Tracks come from Artlist or Epidemic Sound; logins are in Bitwarden. The track must be licensed before the video is published.
 
 ## What you get back
 
